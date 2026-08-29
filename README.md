@@ -1,4 +1,4 @@
-# Casting Should Be Free ![Downloads](https://img.shields.io/github/hamburbur-org/Casting-Should-Be-Free/total)
+# Casting Should Be Free ![Downloads](https://img.shields.io/github/downloads/hamburbur-org/Casting-Should-Be-Free/total)
 
 > Legal Notice<br>
 > This project is licensed under the GNU General Public License v2.0
