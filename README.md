@@ -11,4 +11,4 @@ AcuteBunny recently made a free casting mod too but that one is just a mess. It 
 The competitive community could be so much more if they stopped caring so much about their "private methods" thus I made this.
 Enjoy!
 
-![What the mod looks like](https://github.com/HanSolo1000Falcon/CastingShouldBeFree/blob/master/CastingShouldBeFree/Resources/Sk%C3%A4rmbild%202025-09-16%20204251.png)
+![What the mod looks like](https://github.com/hamburbur-org/Casting-Should-Be-Free/blob/master/CastingShouldBeFree/Resources/Sk%C3%A4rmbild%202025-09-16%20204251.png)
